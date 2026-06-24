@@ -1,0 +1,14 @@
+<a
+  class="ui-button"
+  [class.ui-button--secondary]="variant === 'secondary'"
+  [class.ui-button--ghost]="variant === 'ghost'"
+  [class.ui-button--sm]="size === 'sm'"
+  [href]="href"
+  [attr.target]="external ? '_blank' : null"
+  [attr.rel]="external ? 'noopener noreferrer' : null"
+>
+  <span><ng-content /></span>
+  @if (icon) {
+    <svg [lucideIcon]="icon" class="ui-button__icon" aria-hidden="true"></svg>
+  }
+</a>

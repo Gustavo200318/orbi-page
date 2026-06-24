@@ -1,0 +1,180 @@
+
+> orbi@0.0.0 start
+> ng serve --host 127.0.0.1 --port 4200
+
+Initial chunk files | Names         |  Raw size
+polyfills.js        | polyfills     |  88.09 kB | 
+main.js             | main          |  52.58 kB | 
+styles.css          | styles        |  23.21 kB | 
+
+                    | Initial total | 163.88 kB
+
+Application bundle generation complete. [2.026 seconds]
+
+Watch mode enabled. Watching for file changes...
+  ➜  Local:   http://127.0.0.1:4200/
+Initial chunk files | Names | Raw size
+main.js             | main  | 53.46 kB | 
+
+Application bundle generation complete. [0.275 seconds]
+
+Page reload sent to client(s).
+Initial chunk files | Names  | Raw size
+styles.css          | styles | 23.31 kB | 
+
+Application bundle generation complete. [0.116 seconds]
+
+HMR update sent to client(s).
+Initial chunk files | Names  | Raw size
+main.js             | main   | 52.33 kB | 
+styles.css          | styles | 23.08 kB | 
+
+Application bundle generation complete. [0.171 seconds]
+
+Page reload sent to client(s).
+Initial chunk files | Names | Raw size
+main.js             | main  | 52.35 kB | 
+
+Application bundle generation complete. [0.163 seconds]
+
+Page reload sent to client(s).
+Initial chunk files | Names | Raw size
+main.js             | main  | 59.17 kB | 
+
+Application bundle generation complete. [0.284 seconds]
+
+Page reload sent to client(s).
+Initial chunk files | Names  | Raw size
+styles.css          | styles | 26.37 kB | 
+
+Application bundle generation complete. [0.076 seconds]
+
+HMR update sent to client(s).
+Initial chunk files | Names | Raw size
+main.js             | main  | 59.80 kB | 
+
+Application bundle generation complete. [0.235 seconds]
+
+Page reload sent to client(s).
+Initial chunk files | Names  | Raw size
+styles.css          | styles | 28.06 kB | 
+
+Application bundle generation complete. [0.079 seconds]
+
+HMR update sent to client(s).
+Initial chunk files | Names  | Raw size
+styles.css          | styles | 28.16 kB | 
+
+Application bundle generation complete. [0.065 seconds]
+
+HMR update sent to client(s).
+Initial chunk files | Names  | Raw size
+styles.css          | styles | 28.49 kB | 
+
+Application bundle generation complete. [0.062 seconds]
+
+HMR update sent to client(s).
+Initial chunk files | Names  | Raw size
+main.js             | main   | 59.89 kB | 
+styles.css          | styles | 28.67 kB | 
+
+Application bundle generation complete. [0.105 seconds]
+
+Page reload sent to client(s).
+Initial chunk files | Names  | Raw size
+styles.css          | styles | 38.59 kB | 
+
+Application bundle generation complete. [0.085 seconds]
+
+HMR update sent to client(s).
+Initial chunk files | Names  | Raw size
+styles.css          | styles | 38.59 kB | 
+
+Application bundle generation complete. [0.071 seconds]
+
+HMR update sent to client(s).
+Initial chunk files | Names  | Raw size
+main.js             | main   | 59.98 kB | 
+styles.css          | styles | 39.96 kB | 
+
+Application bundle generation complete. [0.110 seconds]
+
+Page reload sent to client(s).
+Initial chunk files | Names  | Raw size
+styles.css          | styles | 46.75 kB | 
+
+Application bundle generation complete. [0.094 seconds]
+
+HMR update sent to client(s).
+Initial chunk files | Names  | Raw size
+styles.css          | styles | 46.78 kB | 
+
+Application bundle generation complete. [0.071 seconds]
+
+HMR update sent to client(s).
+Initial chunk files | Names  | Raw size
+styles.css          | styles | 46.77 kB | 
+
+Application bundle generation complete. [0.063 seconds]
+
+HMR update sent to client(s).
+Initial chunk files | Names  | Raw size
+styles.css          | styles | 46.82 kB | 
+
+Application bundle generation complete. [0.066 seconds]
+
+HMR update sent to client(s).
+Initial chunk files | Names  | Raw size
+styles.css          | styles | 46.82 kB | 
+
+Application bundle generation complete. [0.061 seconds]
+
+HMR update sent to client(s).
+Initial chunk files | Names  | Raw size
+styles.css          | styles | 46.82 kB | 
+
+Application bundle generation complete. [0.063 seconds]
+
+HMR update sent to client(s).
+Initial chunk files | Names  | Raw size
+styles.css          | styles | 46.85 kB | 
+
+Application bundle generation complete. [0.059 seconds]
+
+HMR update sent to client(s).
+Initial chunk files | Names  | Raw size
+styles.css          | styles | 29.42 kB | 
+
+Application bundle generation complete. [0.062 seconds]
+
+HMR update sent to client(s).
+Initial chunk files | Names | Raw size
+main.js             | main  | 60.04 kB | 
+
+Application bundle generation complete. [0.197 seconds]
+
+Page reload sent to client(s).
+Initial chunk files | Names  | Raw size
+styles.css          | styles | 29.82 kB | 
+
+Application bundle generation complete. [0.088 seconds]
+
+HMR update sent to client(s).
+Initial chunk files | Names | Raw size
+main.js             | main  | 60.17 kB | 
+
+Application bundle generation complete. [0.214 seconds]
+
+Page reload sent to client(s).
+Initial chunk files | Names  | Raw size
+styles.css          | styles | 29.93 kB | 
+
+Application bundle generation complete. [0.052 seconds]
+
+HMR update sent to client(s).
+Initial chunk files | Names  | Raw size
+styles.css          | styles | 29.97 kB | 
+
+Application bundle generation complete. [0.094 seconds]
+
+HMR update sent to client(s).

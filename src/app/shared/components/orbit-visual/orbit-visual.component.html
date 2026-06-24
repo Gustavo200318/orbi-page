@@ -1,0 +1,15 @@
+<div
+  class="orbit-visual"
+  [class.orbit-visual--compact]="compact"
+  [style.--total]="items.length"
+  aria-hidden="true"
+>
+  <div class="orbit-visual__ring orbit-visual__ring--outer"></div>
+  <div class="orbit-visual__ring orbit-visual__ring--inner"></div>
+  <div class="orbit-visual__dot"></div>
+  <div class="orbit-visual__center">{{ centerText }}</div>
+
+  @for (item of items; track item; let index = $index) {
+    <span class="orbit-visual__word" [style.--i]="index">{{ item }}</span>
+  }
+</div>

@@ -1,0 +1,18 @@
+<section class="section process" id="processo">
+  <div class="container">
+    <div appReveal>
+      <app-section-title
+        eyebrow="Processo"
+        title="Do primeiro contato ao lançamento."
+        subtitle="Uma rota clara para transformar ideia em produto digital, com decisões visuais e técnicas alinhadas ao objetivo do negócio."
+        align="center"
+      />
+    </div>
+
+    <div class="process__timeline">
+      @for (step of steps; track step.number; let index = $index) {
+        <app-process-step [step]="step" [appReveal]="index * 80 + 'ms'" />
+      }
+    </div>
+  </div>
+</section>

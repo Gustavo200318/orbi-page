@@ -1,0 +1,75 @@
+<section class="section portfolio" id="portfolio">
+  <div class="container portfolio__inner">
+    <div class="portfolio__intro" appReveal>
+      <app-section-title
+        eyebrow="Portfólio"
+        title="Projetos com presença real, sem vitrine inventada."
+        subtitle="A Orbi mostra o que já está no ar e o que está em produção. Quando um projeto sai, ele entra aqui com preview, contexto e link."
+      />
+    </div>
+
+    <div class="portfolio__layout">
+      <a
+        class="portfolio-showcase"
+        [href]="featured.href"
+        target="_blank"
+        rel="noopener noreferrer"
+        appReveal="80ms"
+        aria-label="Ver projeto Harvest Idiomas"
+      >
+        <div class="portfolio-showcase__media">
+          <div class="portfolio-showcase__browser">
+            <div class="portfolio-showcase__bar" aria-hidden="true">
+              <span></span>
+              <span></span>
+              <span></span>
+              <small>harvestidiomas.com.br</small>
+            </div>
+            <img [src]="featured.image" alt="Preview da landing page Harvest Idiomas" loading="lazy">
+          </div>
+        </div>
+
+        <div class="portfolio-showcase__content">
+          <div class="portfolio-showcase__meta">
+            <span>{{ featured.status }}</span>
+            <small>{{ featured.type }}</small>
+          </div>
+
+          <h3>{{ featured.title }}</h3>
+          <p>{{ featured.description }}</p>
+
+          <div class="portfolio-showcase__chips" aria-label="Categorias do projeto">
+            <span>Landing page</span>
+            <span>Idiomas</span>
+            <span>Captação</span>
+          </div>
+
+          <strong class="portfolio-showcase__link">
+            Ver projeto
+            <svg lucideIcon="arrow-right" aria-hidden="true"></svg>
+          </strong>
+        </div>
+      </a>
+
+      <aside class="portfolio-pipeline" appReveal="160ms">
+        <p class="eyebrow">Em produção</p>
+        <h3>Próximos projetos</h3>
+        <p class="portfolio-pipeline__text">
+          Estes entram como pipeline por enquanto. Quando estiverem prontos, ganham imagem, contexto e link como case real.
+        </p>
+
+        <div class="portfolio-pipeline__list">
+          @for (item of upcoming; track item.title) {
+            <article class="portfolio-pipeline__item">
+              <div>
+                <span>{{ item.status }}</span>
+                <h4>{{ item.title }}</h4>
+              </div>
+              <p>{{ item.type }}</p>
+            </article>
+          }
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>

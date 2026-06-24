@@ -1,0 +1,51 @@
+<section
+  class="hero"
+  id="inicio"
+>
+  <video
+    #heroVideo
+    class="hero__video"
+    autoplay
+    muted
+    loop
+    playsinline
+    preload="auto"
+    [muted]="true"
+    [loop]="true"
+    [attr.playsinline]="true"
+    [poster]="posterSrc"
+  >
+    <source [src]="videoSrc" type="video/mp4">
+  </video>
+  <div class="hero__overlay"></div>
+
+  <div class="container hero__content">
+    <div class="hero__copy" appReveal>
+      <p class="eyebrow">Estúdio de tecnologia sob medida</p>
+      <h1>Tudo gira em torno do <span>seu negócio.</span></h1>
+      <p class="hero__subtitle">
+        Landing pages, sistemas e apps criados com estratégia, design e tecnologia para transformar ideias em produtos digitais claros, rápidos e prontos para crescer.
+      </p>
+
+      <div class="hero__actions">
+        <app-button [href]="contact.primaryHref">Começar projeto</app-button>
+        <app-button href="#servicos" variant="secondary" icon="chevron-down">Ver serviços</app-button>
+      </div>
+
+      <p class="hero__support">{{ brand.tagline }}</p>
+    </div>
+
+    <div class="hero__metrics" appReveal="120ms" aria-label="Sinais da metodologia Orbi">
+      @for (metric of metrics; track metric.label) {
+        <div>
+          <strong>{{ metric.value }}</strong>
+          <span>{{ metric.label }}</span>
+        </div>
+      }
+    </div>
+  </div>
+
+  <a class="scroll-cue" href="#conceito" aria-label="Ir para a próxima seção">
+    <span></span>
+  </a>
+</section>

@@ -1,0 +1,9 @@
+<app-card [interactive]="true">
+  <article class="service-card">
+    <div class="service-card__icon">
+      <svg [lucideIcon]="service.icon" aria-hidden="true"></svg>
+    </div>
+    <h3>{{ service.title }}</h3>
+    <p>{{ service.description }}</p>
+  </article>
+</app-card>

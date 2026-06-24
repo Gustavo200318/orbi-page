@@ -1,0 +1,18 @@
+<section class="section services" id="servicos">
+  <div class="container">
+    <div appReveal>
+      <app-section-title
+        eyebrow="Serviços"
+        title="O que construímos"
+        subtitle="Produtos digitais para empresas que precisam vender melhor, organizar processos e parecer maiores no mercado."
+        align="center"
+      />
+    </div>
+
+    <div class="services__grid">
+      @for (service of services; track service.title; let index = $index) {
+        <app-service-card [service]="service" [appReveal]="index * 90 + 'ms'" />
+      }
+    </div>
+  </div>
+</section>

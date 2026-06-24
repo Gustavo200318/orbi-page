@@ -1,0 +1,20 @@
+<section class="section beauty-tech">
+  <div class="container beauty-tech__grid">
+    <div appReveal>
+      <app-section-title
+        eyebrow="Além da estética"
+        title="Design bonito chama atenção. Tecnologia bem pensada sustenta o crescimento."
+        subtitle="Na Orbi, cada projeto une estética, performance e funcionalidade. Criamos interfaces com aparência premium, mas também pensamos em estrutura, manutenção, usabilidade e evolução."
+      />
+    </div>
+
+    <div class="beauty-tech__panel" appReveal="120ms">
+      @for (point of points; track point; let index = $index) {
+        <div class="quality-pill" [style.--delay]="index * 70 + 'ms'">
+          <svg lucideIcon="check" aria-hidden="true"></svg>
+          <span>{{ point }}</span>
+        </div>
+      }
+    </div>
+  </div>
+</section>

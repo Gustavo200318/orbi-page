@@ -1,0 +1,20 @@
+<section class="section possibilities" id="possibilidades">
+  <div class="container">
+    <div appReveal>
+      <app-section-title
+        eyebrow="Possibilidades"
+        title="Possibilidades"
+        subtitle="Alguns tipos de projetos que a Orbi pode construir para o seu negócio."
+        align="center"
+      />
+    </div>
+
+    <div class="possibilities__grid">
+      @for (possibility of possibilities; track possibility; let index = $index) {
+        <article class="possibility-card" [appReveal]="index * 55 + 'ms'">
+          <span>{{ possibility }}</span>
+        </article>
+      }
+    </div>
+  </div>
+</section>
